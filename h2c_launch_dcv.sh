@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # --- CONFIGURATION DEFAULT VALUES ---
-DCV_HOST="dcv1.hoffman2.oarc.ucla.edu"             # Plain hostname or IP only
+DCV_HOST="dcv2.hoffman2.oarc.ucla.edu"             # Plain hostname or IP only
 DCV_PORT="8443"
 DCV_USER="$USER"                                   # Default to the current client-side username
 VIEWER_GRACE_SECONDS=15                            # Time the viewer has to read the .dcv file before it is wiped

@@ -21,7 +21,7 @@ param(
 )
 
 # --- CONFIGURATION DEFAULT VALUES ---
-$DcvHost            = 'dcv1.hoffman2.oarc.ucla.edu'   # Plain hostname or IP only
+$DcvHost            = 'dcv2.hoffman2.oarc.ucla.edu'   # Plain hostname or IP only
 $DcvPort            = 8443
 $ViewerGraceSeconds = 15                              # Time the viewer has to read the .dcv file before it is wiped
 $DcvDownloadUrl     = 'https://www.amazondcv.com/'
